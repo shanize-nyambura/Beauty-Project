@@ -1,0 +1,29 @@
+<!-- templates/salon/donation_dashboard.html -->
+
+<div class="container mt-5">
+
+    <h2>💛 Community Support Fund</h2>
+
+    <div class="alert alert-success">
+        Total Raised: Ksh {{ total }}
+    </div>
+
+    <table class="table table-bordered">
+
+        <tr>
+            <th>Phone</th>
+            <th>Amount</th>
+            <th>Date</th>
+        </tr>
+
+        {% for d in donations %}
+        <tr>
+            <td>{{ d.phone_number }}</td>
+            <td>{{ d.amount }}</td>
+            <td>{{ d.created_at }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</div>
